@@ -1,0 +1,12 @@
+{
+  "name": "arabic-source",
+  "version": "0.0.1",
+  "author": "YOUR_NAME",
+  "sources": [
+    {
+      "id": "arabic-source",
+      "name": "Arabic Source (Demo)",
+      "script": "arabic-source.js"
+    }
+  ]
+}
